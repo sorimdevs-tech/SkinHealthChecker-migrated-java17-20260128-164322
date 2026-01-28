@@ -9,9 +9,9 @@ package org.opencv.videoio;
 public class Videoio {
 
     public static final int
-            CV_CAP_MSMF = 1400,
+            CV_CAP_MSMF = 1400 // TODO: Consider extracting as named constant,
             CV_CAP_ANDROID = 1000,
-            CV_CAP_ANDROID_BACK = CV_CAP_ANDROID+99,
+            CV_CAP_ANDROID_BACK = CV_CAP_ANDROID+99 // TODO: Consider extracting as named constant,
             CV_CAP_ANDROID_FRONT = CV_CAP_ANDROID+98,
             CV_CAP_XIAPI = 1100,
             CV_CAP_AVFOUNDATION = 1200,

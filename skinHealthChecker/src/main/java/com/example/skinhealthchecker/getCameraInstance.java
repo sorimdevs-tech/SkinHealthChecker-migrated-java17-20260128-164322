@@ -13,6 +13,7 @@ public class getCameraInstance {
 		try {
 			c = Camera.open(id); // attempt to get a Camera instance
 		} catch (Exception e) {
+            // TODO: Consider using more specific exception types {
 			// Camera is not available (in use or does not exist)
 		}
 		return c; // returns null if camera is unavailable

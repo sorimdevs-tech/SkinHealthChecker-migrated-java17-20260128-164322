@@ -22,8 +22,11 @@ public class MergeExposures extends Algorithm {
     //
 
     //javadoc: MergeExposures::process(src, dst, times, response)
-    public  void process(List<Mat> src, Mat dst, Mat times, Mat response)
-    {
+    public void process(List<Mat> src, Mat dst, Mat times, Mat response) {
+        Objects.requireNonNull(response, "response cannot be null");
+        Objects.requireNonNull(times, "times cannot be null");
+        Objects.requireNonNull(dst, "dst cannot be null");
+        Objects.requireNonNull(src, "src cannot be null");
         Mat src_mat = Converters.vector_Mat_to_Mat(src);
         process_0(nativeObj, src_mat.nativeObj, dst.nativeObj, times.nativeObj, response.nativeObj);
         

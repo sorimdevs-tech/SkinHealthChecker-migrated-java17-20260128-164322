@@ -22,8 +22,10 @@ public class CalibrateCRF extends Algorithm {
     //
 
     //javadoc: CalibrateCRF::process(src, dst, times)
-    public  void process(List<Mat> src, Mat dst, Mat times)
-    {
+    public void process(List<Mat> src, Mat dst, Mat times) {
+        Objects.requireNonNull(times, "times cannot be null");
+        Objects.requireNonNull(dst, "dst cannot be null");
+        Objects.requireNonNull(src, "src cannot be null");
         Mat src_mat = Converters.vector_Mat_to_Mat(src);
         process_0(nativeObj, src_mat.nativeObj, dst.nativeObj, times.nativeObj);
         

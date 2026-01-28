@@ -36,6 +36,7 @@ public class Manual extends AppCompatActivity {
         captureButton32.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+        Objects.requireNonNull(v, "v cannot be null");
                 //
 
                 Intent intent23 = new Intent(getApplicationContext(), CameraActivity.class);

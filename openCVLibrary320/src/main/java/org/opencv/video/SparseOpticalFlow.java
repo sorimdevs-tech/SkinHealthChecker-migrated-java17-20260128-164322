@@ -19,8 +19,13 @@ public class SparseOpticalFlow extends Algorithm {
     //
 
     //javadoc: SparseOpticalFlow::calc(prevImg, nextImg, prevPts, nextPts, status, err)
-    public  void calc(Mat prevImg, Mat nextImg, Mat prevPts, Mat nextPts, Mat status, Mat err)
-    {
+    public void calc(Mat prevImg, Mat nextImg, Mat prevPts, Mat nextPts, Mat status, Mat err) {
+        Objects.requireNonNull(err, "err cannot be null");
+        Objects.requireNonNull(status, "status cannot be null");
+        Objects.requireNonNull(nextPts, "nextPts cannot be null");
+        Objects.requireNonNull(prevPts, "prevPts cannot be null");
+        Objects.requireNonNull(nextImg, "nextImg cannot be null");
+        Objects.requireNonNull(prevImg, "prevImg cannot be null");
         
         calc_0(nativeObj, prevImg.nativeObj, nextImg.nativeObj, prevPts.nativeObj, nextPts.nativeObj, status.nativeObj, err.nativeObj);
         

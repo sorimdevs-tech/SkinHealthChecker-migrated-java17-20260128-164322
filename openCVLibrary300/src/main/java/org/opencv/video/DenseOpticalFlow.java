@@ -19,8 +19,10 @@ public class DenseOpticalFlow extends Algorithm {
     //
 
     //javadoc: DenseOpticalFlow::calc(I0, I1, flow)
-    public  void calc(Mat I0, Mat I1, Mat flow)
-    {
+    public void calc(Mat I0, Mat I1, Mat flow) {
+        Objects.requireNonNull(flow, "flow cannot be null");
+        Objects.requireNonNull(I1, "I1 cannot be null");
+        Objects.requireNonNull(I0, "I0 cannot be null");
         
         calc_0(nativeObj, I0.nativeObj, I1.nativeObj, flow.nativeObj);
         

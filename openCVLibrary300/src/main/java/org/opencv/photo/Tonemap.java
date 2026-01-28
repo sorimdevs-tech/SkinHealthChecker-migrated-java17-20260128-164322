@@ -19,8 +19,9 @@ public class Tonemap extends Algorithm {
     //
 
     //javadoc: Tonemap::process(src, dst)
-    public  void process(Mat src, Mat dst)
-    {
+    public void process(Mat src, Mat dst) {
+        Objects.requireNonNull(dst, "dst cannot be null");
+        Objects.requireNonNull(src, "src cannot be null");
         
         process_0(nativeObj, src.nativeObj, dst.nativeObj);
         
